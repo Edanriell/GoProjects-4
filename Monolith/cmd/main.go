@@ -18,7 +18,7 @@ func main() {
 	ctx := context.Background()
 
 	// This is the test key from Stripe's documentation.
-	stripeTestAPIKey := "sk_test_4eC39HqLyjWDarjtT1zdp7dc"
+	stripeTestAPIKey := "take_from_stripe_docs"
 
 	// This is a test token from Stripe's documentation.
 	cardToken := "tok_visa"
